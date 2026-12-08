@@ -48,12 +48,12 @@ export function entryAsOf(sorted: ValueEntry[] | undefined, date: string): Value
  * (carried forward), assets added and debts subtracted.
  */
 export function totalsAsOf(accounts: Account[], grouped: Map<string, ValueEntry[]>, date: string): Totals {
-  const byType: Record<AccountType, number> = { bank: 0, pension: 0, isa: 0, debt: 0 };
+  const byType: Record<AccountType, number> = { bank: 0, pension: 0, isa: 0, property: 0, debt: 0 };
   for (const a of accounts) {
     const e = entryAsOf(grouped.get(a.id), date);
     if (e) byType[a.type] += e.value;
   }
-  const netWorth = byType.bank + byType.pension + byType.isa - byType.debt;
+  const netWorth = byType.bank + byType.pension + byType.isa + byType.property - byType.debt;
   return { netWorth: round2(netWorth), byType };
 }
 

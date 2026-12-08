@@ -89,6 +89,7 @@ p { line-height: 1.45; }
 .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .choice { border: 1px solid var(--border); border-radius: 10px; padding: 12px; background: var(--surface); text-align: center; font-weight: 500; }
 .choice input { position: absolute; opacity: 0; pointer-events: none; }
+.choice:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .choice.active { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
 .choice:has(input:focus-visible) { outline: 2px solid var(--accent); }
 

@@ -74,7 +74,7 @@ function AddAccount({ onDone }: { onDone: () => void }) {
       <button className="back" onClick={onDone}>‹ Accounts</button>
       <h1>Add account</h1>
       <label className="field"><span>Name</span>
-        <input value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Nationwide current account" autoFocus />
+        <input value={name} onChange={(e) => setName(e.target.value)} placeholder={type === "property" ? "e.g. Home" : type === "debt" ? "e.g. Mortgage or credit card" : "e.g. Nationwide current account"} autoFocus />
       </label>
       <fieldset className="field">
         <legend>Type</legend>
@@ -87,7 +87,8 @@ function AddAccount({ onDone }: { onDone: () => void }) {
           ))}
         </div>
       </fieldset>
-      <label className="field"><span>{type === "debt" ? "Amount owed" : "Current value"} (optional)</span>
+      {type === "property" && <p className="muted small">Enter its estimated market value. Add any mortgage separately as a debt, so your net worth counts only your equity.</p>}
+      <label className="field"><span>{type === "debt" ? "Amount owed" : type === "property" ? "Estimated value" : "Current value"} (optional)</span>
         <div className="money-input"><span>£</span>
           <input inputMode="decimal" value={value} onChange={(e) => setValueStr(e.target.value)} placeholder="0.00" aria-invalid={value !== "" && parsed === null} />
         </div>

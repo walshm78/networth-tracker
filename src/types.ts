@@ -1,9 +1,10 @@
-export type AccountType = "bank" | "pension" | "isa" | "debt";
+export type AccountType = "bank" | "pension" | "isa" | "property" | "debt";
 
 export const ACCOUNT_TYPES: { type: AccountType; label: string; plural: string }[] = [
   { type: "bank", label: "Bank account", plural: "Bank accounts" },
   { type: "isa", label: "Stocks & shares ISA", plural: "Stocks & shares ISAs" },
   { type: "pension", label: "Pension", plural: "Pensions" },
+  { type: "property", label: "Property", plural: "Property" },
   { type: "debt", label: "Debt", plural: "Debts" },
 ];
 

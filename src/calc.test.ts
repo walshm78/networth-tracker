@@ -21,6 +21,12 @@ describe("totalsAsOf", () => {
     expect(t.byType.isa).toBe(5000);
     expect(t.netWorth).toBe(26000);
   });
+  it("counts property as an asset, with its mortgage as a debt", () => {
+    const acc2 = [acc("home", "property"), acc("mortgage", "debt")];
+    const t = totalsAsOf(acc2, groupEntries([e("home", "2026-01-01", 300000), e("mortgage", "2026-01-01", 180000)]), "2026-01-01");
+    expect(t.byType.property).toBe(300000);
+    expect(t.netWorth).toBe(120000);
+  });
   it("ignores accounts with no value yet", () => {
     expect(totalsAsOf(accounts, groupEntries(entries), "2025-12-31").netWorth).toBe(0);
   });
