@@ -71,7 +71,7 @@ export default function Settings({ accounts, entries }: Props) {
 
       <h2>About</h2>
       <div className="card pad">
-        <p className="small">Net worth = bank accounts + ISAs + pensions + property − debts (including mortgages). For each account, the most recent value on or before a date is used, so you only need to update accounts that have changed.</p>
+        <p className="small">Net worth = cash + ISAs + pensions + property − debts (including mortgages). For each account, the most recent value on or before a date is used, so you only need to update accounts that have changed.</p>
         {persisted !== null && <p className="muted small">Protected storage: {persisted ? "on (Chrome won't clear data automatically)" : "off. Install the app to your home screen to turn it on."}</p>}
       </div>
 

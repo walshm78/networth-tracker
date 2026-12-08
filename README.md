@@ -1,6 +1,6 @@
 # Net Worth Tracker
 
-A simple personal finance tracker for an Android phone. Record the value of your bank accounts, stocks & shares ISAs, pensions, property and debts about once a month, and see your net worth and a chart of it over 1M / 3M / 6M / 1Y / 5Y / All.
+A simple personal finance tracker for an Android phone. Record the value of your cash (bank and savings accounts), stocks & shares ISAs, pensions, property and debts about once a month, and see your net worth and a chart of it over 1M / 3M / 6M / 1Y / 5Y / All.
 
 It's an installable web app (PWA): open it in Chrome on Android, then **⋮ → Add to Home screen / Install app**. It works offline.
 
@@ -8,7 +8,7 @@ It's an installable web app (PWA): open it in Chrome on Android, then **⋮ → 
 
 ## How net worth is calculated
 
-Net worth = bank accounts + ISAs + pensions + property − debts. Record a property at its estimated market value and its mortgage separately as a debt, so your equity shows correctly. For any date, each account's most recent value on or before that date is used, so you only need to update accounts that have changed. Debts are entered as the positive amount owed.
+Net worth = cash + ISAs + pensions + property − debts. Record a property at its estimated market value and its mortgage separately as a debt, so your equity shows correctly. For any date, each account's most recent value on or before that date is used, so you only need to update accounts that have changed. Debts are entered as the positive amount owed.
 
 ## Development
 

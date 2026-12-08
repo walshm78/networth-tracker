@@ -19,7 +19,7 @@ export default function Dashboard({ accounts, entries, goTo }: Props) {
     return (
       <section className="empty">
         <h1>Net worth</h1>
-        <p>Add your bank accounts, ISAs, pensions and debts to start tracking.</p>
+        <p>Add your cash, ISAs, pensions, property and debts to start tracking.</p>
         <button className="primary" onClick={() => goTo("accounts")}>Add your first account</button>
       </section>
     );
